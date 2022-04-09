@@ -9,5 +9,5 @@ To run the containers in detached mode:
 ## Running with tye
 Make sure you are in the root directory of the project and run:
 `tye run`
-to start the tye orchestrator. If you wish to run the .NET projects with code change scanning run:
+to start the tye orchestrator. If you wish to run the .NET projects with hot reload run:
 `tye run --watch`
