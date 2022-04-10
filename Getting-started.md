@@ -19,7 +19,7 @@ Make sure you are in the root directory of the project and run the following com
 ```text
 tye run
 ```
- If you wish to run the .NET projects with hot reload run the following. This will scan the project's files for any changes and automatically will rebuild the changed libraries and executables.
+ If you wish to run the .NET projects with hot reload run the following. This will scan the project's files for any changes and will automatically rebuild the changed libraries and executables.
 ```text
 tye run --watch
 ```
